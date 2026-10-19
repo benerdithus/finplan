@@ -3,7 +3,7 @@
 header("Content-Type: application/json; charset=UTF-8");
 require_once "dbconnect.php";
 
-$query = "SELECT * FROM dbxCostCategory";
+$query = "SELECT * FROM dbxCostCategory ORDER BY CostName ASC";
 $result = mysqli_query($conn, $query);
 
 if (!$result) {
